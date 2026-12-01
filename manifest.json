@@ -1,0 +1,9 @@
+{
+	"id": "nicobako",
+	"name": "Nicobako",
+	"version": "0.1.0",
+	"minAppVersion": "1.5.0",
+	"description": "Nicobako's personal collection of Obsidian tools.",
+	"author": "Nicobako",
+	"isDesktopOnly": false
+}
